@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" width="200" height="60">
+  <defs>
+    <linearGradient id="towerGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#00E5A0;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#00A86B;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="signalGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#00E5A0;stop-opacity:0.3" />
+      <stop offset="100%" style="stop-color:#00E5A0;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Tower body -->
+  <polygon points="30,8 26,52 34,52" fill="url(#towerGrad)" />
+  <!-- Tower crossbar top -->
+  <rect x="22" y="18" width="16" height="2.5" rx="1.2" fill="#00E5A0" />
+  <!-- Tower crossbar mid -->
+  <rect x="20" y="30" width="20" height="2.5" rx="1.2" fill="#00A86B" />
+  <!-- Tower base legs -->
+  <polygon points="26,52 18,58 22,58" fill="#00A86B" />
+  <polygon points="34,52 42,58 38,58" fill="#00A86B" />
+  <!-- Base line -->
+  <rect x="18" y="56" width="24" height="2.5" rx="1.2" fill="#00E5A0" />
+
+  <!-- Signal arcs -->
+  <path d="M 46 28 Q 52 20 46 12" stroke="url(#signalGrad)" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+  <path d="M 50 31 Q 60 20 50 9" stroke="#00E5A0" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.7"/>
+  <path d="M 54 34 Q 68 20 54 6" stroke="#00E5A0" stroke-width="1.6" fill="none" stroke-linecap="round" opacity="0.4"/>
+
+  <!-- Company name -->
+  <text x="72" y="28" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" letter-spacing="0.5">YHYD TECH</text>
+  <!-- Subtitle -->
+  <text x="72" y="44" font-family="'Segoe UI', Arial, sans-serif" font-size="7.5" font-weight="400" fill="#00E5A0" letter-spacing="2">INTELLIGENT TECHNOLOGY</text>
+  <!-- Divider line -->
+  <rect x="72" y="32" width="118" height="0.8" fill="#00E5A0" opacity="0.4"/>
+</svg>
